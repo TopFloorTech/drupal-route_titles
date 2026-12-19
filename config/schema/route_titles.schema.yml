@@ -1,0 +1,7 @@
+route_titles.settings:
+  type: config_object
+  label: 'Route Titles settings'
+  mapping:
+    titles:
+      type: text
+      label: 'Route titles, one "route.name|Title" per line'
